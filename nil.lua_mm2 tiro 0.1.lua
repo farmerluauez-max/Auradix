@@ -11,7 +11,7 @@ local hasReset = false -- Flag to track if the character has been reset
 local hasExecutedOnce = false -- Flag to ensure second script executes only once
 
 -- Default tween speed
-local TWEEN_SPEED = 24
+local TWEEN_SPEED = 28
 local TELEPORT_DISTANCE = 200
 
 -- Enquanto um farm está ligado: sem colisão e flutuando, para não subir no mapa
