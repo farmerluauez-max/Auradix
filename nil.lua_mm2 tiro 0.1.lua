@@ -256,7 +256,7 @@ local function startCoinCollector()
             local targetCoin = findNearestCoin(coinContainer)
             if not targetCoin then
                 warn("No unvisited coins available in the active map. Retrying...")
-                wait(0.01)
+                wait(0.001)
                 continue
             end
 
@@ -830,7 +830,7 @@ sections.MainSection2:Slider({
     Name = "Tween Speed",
     Default = 24,
     Minimum = 1,
-    Maximum = 25,
+    Maximum = 29,
     DisplayMethod = "Number",
     Precision = 0,
     Callback = function(Value)
